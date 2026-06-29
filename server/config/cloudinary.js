@@ -12,8 +12,8 @@ const storage = new CloudinaryStorage({
   cloudinary: cloudinary,
   params: {
     folder: "smart-resume-app",
-    allowed_formats: ["jpg", "png", "pdf", "jpeg"],
-    resource_type: "auto",
+    resource_type: "raw",
+    format: "pdf",
   },
 });
 
